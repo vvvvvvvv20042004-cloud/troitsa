@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Документы и сертификаты | ТРОИЦА</title>
+<meta name="description" content="Сертификат соответствия Nero Karjala (ГОСТ 9479-2011), дипломы выставок Некрополь 2019, 2023 и Индустрия Камня 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600&family=Cormorant:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar" id="topbar">
+  <div class="wrap nav">
+    <a href="index.html" class="brand">
+      <img src="images/logo-full.png" alt="ТРОИЦА" class="brand-logo">
+    </a>
+    <nav class="menu">
+      <a href="deposits.html">Месторождения</a>
+      <a href="products.html">Продукция</a>
+      <a href="docs.html">Документы</a>
+      <a href="news.html">Новости</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <a href="index.html#quiz" class="nav-cta">Рассчитать заказ</a>
+    <button class="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="deposits.html">Месторождения</a>
+    <a href="products.html">Продукция</a>
+    <a href="docs.html">Документы</a>
+    <a href="news.html">Новости</a>
+    <a href="contacts.html">Контакты</a>
+    <a href="index.html#quiz" class="mm-cta">Рассчитать заказ</a>
+  </nav>
+</header>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Главная</a> / <span>Документы</span></div>
+    <h1>Качество <span class="ac">подтверждено</span></h1>
+    <p>Вся продукция сопровождается сертификатами соответствия и полным пакетом закрывающих документов. Компания — постоянный участник профильных отраслевых выставок.</p>
+  </div>
+</section>
+
+<section class="content">
+  <div class="wrap">
+    <div class="docs-grid">
+      <div class="doc-card reveal"><div class="tag">Сертификат</div><h3>Nero Karjala</h3><p>Сертификат соответствия на блоки и памятники из габбро-диабаза месторождения «Кирилловское». Соответствие ГОСТ 9479-2011. Действует до 26.10.2028.</p></div>
+      <div class="doc-card reveal"><div class="tag">Диплом · 2019</div><h3>Некрополь</h3><p>Диплом за участие в международной выставке «Некрополь — TANEXPO World Russia», Москва, 2019.</p></div>
+      <div class="doc-card reveal"><div class="tag">Диплом · 2023</div><h3>Некрополь</h3><p>Диплом за участие в 31-й международной выставке «Некрополь — World Russia 2023», Москва.</p></div>
+      <div class="doc-card reveal"><div class="tag">Участник · 2026</div><h3>Индустрия Камня</h3><p>Участник 26-й международной выставки «Индустрия Камня / Stone Industry 2026», МВЦ «Крокус Экспо», Москва, 24–26 июня 2026.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="foot-mega"><div class="word">ТРОИЦА</div></div>
+<footer id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <img src="images/logo-plate.png" alt="ТРОИЦА">
+        <p>Добыча и производство изделий из чёрного габбро-диабаза с собственных месторождений Карелии. Без посредников.</p>
+      </div>
+      <div><h5>Навигация</h5><a href="deposits.html">Месторождения</a><a href="products.html">Продукция</a><a href="docs.html">Документы</a><a href="news.html">Новости</a><a href="contacts.html">Контакты</a></div>
+      <div><h5>Контакты</h5><a href="tel:+79214692270">8 921 469-22-70</a><a href="tel:+79215212199">8 921 521-21-99</a><a href="mailto:ooo.troicza@bk.ru">ooo.troicza@bk.ru</a><a href="https://vk.com/granit10region" target="_blank" rel="noopener">ВКонтакте</a><p style="margin-top:8px">г. Петрозаводск, ул. Дружбы, 3А</p></div>
+      <div><h5>Месторождения</h5><p>Кирилловское</p><p>Маварское</p><p>Другорецкое</p></div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ООО «Троица»</span>
+      <span>Габбро-диабаз · Карелия · Nero Karjala</span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" id="toTop" aria-label="Наверх">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4*70)+'ms';io.observe(el)});
+const tb=document.getElementById('topbar');
+const toTop=document.getElementById('toTop');
+addEventListener('scroll',()=>{
+  tb.classList.toggle('scrolled',scrollY>40);
+  toTop.classList.toggle('show',scrollY>500);
+});
+toTop.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+// burger
+const burger=document.querySelector('.burger');const mm=document.getElementById('mobileMenu');
+if(burger){burger.addEventListener('click',()=>{burger.classList.toggle('open');mm.classList.toggle('show')});
+  mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{burger.classList.remove('open');mm.classList.remove('show')}));}
+// count-up
+function countUp(el){const to=+el.dataset.to;const cnt=el.querySelector('.cnt');const dur=1500;const t0=performance.now();
+  function tick(t){const p=Math.min((t-t0)/dur,1);const e=1-Math.pow(1-p,3);
+    cnt.textContent=Math.round(to*e);if(p<1)requestAnimationFrame(tick);}requestAnimationFrame(tick);}
+const so=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting&&e.target.dataset.to){countUp(e.target);so.unobserve(e.target)}})},{threshold:.6});
+document.querySelectorAll('.num[data-to]').forEach(n=>so.observe(n));
+</script>
+</body>
+</html>
